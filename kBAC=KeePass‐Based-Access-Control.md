@@ -1,5 +1,5 @@
 Welcome to the kBAC wiki!
-kBAC=KeePass-Based Access Control
+
 
 1. User upload his .kdbx database
 2. An unique .kdbx ID is generated
